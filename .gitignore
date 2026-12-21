@@ -1,0 +1,14 @@
+# Local credentials and publisher/runtime caches never belong to distribution.
+**/.pack-updater/
+**/credentials.json
+**/credentials.local.json
+**/token.txt
+.env
+.env.*
+*.tmp
+*.part
+.publisher.lock
+.publisher-backups/
+.build-client-*/
+.client-publisher.lock
+.client-build.lock

@@ -1,0 +1,2809 @@
+{
+  "schema": 2,
+  "packId": "kongqi-client-test",
+  "version": "client-test-2",
+  "side": "client",
+  "minecraft": "1.20.1",
+  "loader": "0.19.5",
+  "bundle": {
+    "file": "client.mrpack",
+    "size": 14854564,
+    "sha256": "353ad5f0151a0fbb33d8a6ad39b281c143136f68c7c26453c08eea7b1a9649dd"
+  },
+  "files": [
+    {
+      "path": "config/CoroUtil/General.toml",
+      "size": 129,
+      "sha256": "ea7451d8bf8033ccae1c3d81e1ca0bcf3ae113777bbf1f9bcea38b1ca83b6651",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/CoroUtil/General.toml"
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "size": 135,
+      "sha256": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/MouseTweaks.cfg"
+    },
+    {
+      "path": "config/advancementplaques-common.toml",
+      "size": 3014,
+      "sha256": "5db70fd20fa13d33b74096dbf3283f4b4af60181f4a324ec151d256c6d59b7ee",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/advancementplaques-common.toml"
+    },
+    {
+      "path": "config/amendments-client.json",
+      "size": 1962,
+      "sha256": "b405cb340e8905b724bd9c3c0f938c15eb13192dedf20f9f867897b62d4064d8",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/amendments-client.json"
+    },
+    {
+      "path": "config/amendments-common.json",
+      "size": 2375,
+      "sha256": "ba760f7b32dfc070277a7fadc8a8b2e4f443fa8859859a6a9d0931418ed2500f",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/amendments-common.json"
+    },
+    {
+      "path": "config/appleskin.json5",
+      "size": 1327,
+      "sha256": "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/appleskin.json5"
+    },
+    {
+      "path": "config/barteringstation-client.toml",
+      "size": 137,
+      "sha256": "a5a74ddde8130b1e8cb44fefd0d39feec1b55557259ac7ee1a6d3860031ebb51",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/barteringstation-client.toml"
+    },
+    {
+      "path": "config/barteringstation-server.toml",
+      "size": 530,
+      "sha256": "9eb7f3639d361ec09d02366832452ef1bd702eedf87fd070c4e10d30b276af73",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/barteringstation-server.toml"
+    },
+    {
+      "path": "config/betteradvancements.json",
+      "size": 597,
+      "sha256": "82ffaabd04cb676394314ad57bacb68b9160d2d8fec5109f1f106115e71417af",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betteradvancements.json"
+    },
+    {
+      "path": "config/betterdeserttemples-fabric-1_20.toml",
+      "size": 66,
+      "sha256": "06a1b8b7774df6bef4dc9b82e140a4211d41c93178ee0d9d25105d05a6c20566",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betterdeserttemples-fabric-1_20.toml"
+    },
+    {
+      "path": "config/betterdungeons-fabric-1_20.toml",
+      "size": 418,
+      "sha256": "c0809814af173f138d83495d36aabcccda93ba2f2a49ec5b7e1c87a201efee77",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betterdungeons-fabric-1_20.toml"
+    },
+    {
+      "path": "config/betterjungletemples-fabric-1_20.toml",
+      "size": 65,
+      "sha256": "69a3aa51ef5a881f01a6515f72a57a10b8df7c7b93588f424fc07c864a0933e1",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betterjungletemples-fabric-1_20.toml"
+    },
+    {
+      "path": "config/bettermineshafts-fabric-1_20.toml",
+      "size": 595,
+      "sha256": "d486f4672659b59f9a855d9ebce345d8a983c504d24b99613ce280db657c40f5",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/bettermineshafts-fabric-1_20.toml"
+    },
+    {
+      "path": "config/betteroceanmonuments-fabric-1_20.toml",
+      "size": 41,
+      "sha256": "dbba9af53d8bfb9f46cb4c9ab525a72026ad0a13c36e8dd8efe7398a767c3187",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betteroceanmonuments-fabric-1_20.toml"
+    },
+    {
+      "path": "config/betterstrongholds-fabric-1_20.toml",
+      "size": 145,
+      "sha256": "2dae469f9196a363cb5e9fb614788224a713378f22300a1afd6486f1d43766a2",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betterstrongholds-fabric-1_20.toml"
+    },
+    {
+      "path": "config/betterwitchhuts-fabric-1_20.toml",
+      "size": 41,
+      "sha256": "063ce4f60934ab166dade45375ef5518df74be2c6c1e1f1a52ec181013803197",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/betterwitchhuts-fabric-1_20.toml"
+    },
+    {
+      "path": "config/cardinal-components-api.properties",
+      "size": 273,
+      "sha256": "f7e7f346e0724cf9cfb77f44dec2e7d202ea2507729ec7b95ee6a8f089c82982",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/cardinal-components-api.properties"
+    },
+    {
+      "path": "config/carryon-client.json",
+      "size": 676,
+      "sha256": "b66da6824b6141acca353406c20654ebf599c814d50da37006b2bf51009b4f2a",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/carryon-client.json"
+    },
+    {
+      "path": "config/carryon-common.json",
+      "size": 8921,
+      "sha256": "d2b2945b7e3fa413e900997dab2010e03a16646c49945cc74f04a69bf7f3067e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/carryon-common.json"
+    },
+    {
+      "path": "config/chalk.properties",
+      "size": 61,
+      "sha256": "a7204a67feac23416608d2c5d54afd2a9f827db52c34af9f6666ec9abb543617",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/chalk.properties"
+    },
+    {
+      "path": "config/charmofundying-server.toml",
+      "size": 275,
+      "sha256": "23263df6eb7a739dd95fc2e45908115d3f49d976f8299103d6da415223cda998",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/charmofundying-server.toml"
+    },
+    {
+      "path": "config/chat_heads.json5",
+      "size": 229,
+      "sha256": "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/chat_heads.json5"
+    },
+    {
+      "path": "config/civil.properties",
+      "size": 4788,
+      "sha256": "b183b8dd82dc4fcdf6eaa3197c5aee44c551b58f6c31a6eb39860084971f1d2d",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/civil.properties"
+    },
+    {
+      "path": "config/configured-client.toml",
+      "size": 91,
+      "sha256": "c47c73f4be7ea2eceeff24434937f91b5c49533c4ac59012fcd57258cb055667",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/configured-client.toml"
+    },
+    {
+      "path": "config/continuity.json",
+      "size": 122,
+      "sha256": "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/continuity.json"
+    },
+    {
+      "path": "config/creeperoverhaul.jsonc",
+      "size": 1850,
+      "sha256": "9d870b28f9a1479f952f258f7f01aebceb17fdc78c23014469c8ac055fad9bbb",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/creeperoverhaul.jsonc"
+    },
+    {
+      "path": "config/diet-client.toml",
+      "size": 387,
+      "sha256": "475c2b2330c116616724031bb63493cf71e550b3292159613222e6a36a96ac4d",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/diet-client.toml"
+    },
+    {
+      "path": "config/diet-server.toml",
+      "size": 1221,
+      "sha256": "33a356759e36d3dccb3adb1ac7a1494002317f39cdac31778fa18a56625cf7f8",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/diet-server.toml"
+    },
+    {
+      "path": "config/dynamiccrosshair.json5",
+      "size": 3999,
+      "sha256": "072f28e1507d1cb2b952abc811256ea1113c6fd47dee97e7dbb6206f5422e740",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/dynamiccrosshair.json5"
+    },
+    {
+      "path": "config/emi.css",
+      "size": 10183,
+      "sha256": "1b149cd175b2bd85417ae3bf162c4f5169505129c4a811387c4c02ae90bec4cb",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/emi.css"
+    },
+    {
+      "path": "config/enchantinginfuser-server.toml",
+      "size": 11929,
+      "sha256": "6b609e92cdd3c7a3f7530282094acbb3fa0a650a98b1902d97c29359d6d6bdff",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/enchantinginfuser-server.toml"
+    },
+    {
+      "path": "config/enchdesc.json",
+      "size": 189,
+      "sha256": "69e1df6089b71c3c2fe2c7cf6760937094fd22434111f527229a9fcea3f90bc5",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/enchdesc.json"
+    },
+    {
+      "path": "config/explorerscompass.json",
+      "size": 2831,
+      "sha256": "21c1113b8bf7a04a53c26aba3387a5da8b613c468466fe9494bb3ba86bc73900",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/explorerscompass.json"
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "size": 290,
+      "sha256": "df86162e7b2e588eb16c204472a936a5a6a4cc88fc44b79be609fe0a6c5f7692",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/fabric/indigo-renderer.properties"
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "size": 476,
+      "sha256": "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/farmersdelight-client.toml"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "size": 3916,
+      "sha256": "c2357cafdccacb27f58f78dbd60661c2fb254c3fc2744fed9efce64ac25129d9",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/farmersdelight-common.toml"
+    },
+    {
+      "path": "config/farmersdelight.json",
+      "size": 1288,
+      "sha256": "050ba20fca66274c6f8d408a07da0c91a9b30f54a0023639ebcb21bda5c0aa5f",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/farmersdelight.json"
+    },
+    {
+      "path": "config/ferritecore.mixin.properties",
+      "size": 1525,
+      "sha256": "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/ferritecore.mixin.properties"
+    },
+    {
+      "path": "config/firstperson.json",
+      "size": 618,
+      "sha256": "48bdb23fdcbfd8e15910f68bdfb2fad6d5c336a58b8f565569add94269afabf4",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/firstperson.json"
+    },
+    {
+      "path": "config/forgeconfigapiport.toml",
+      "size": 1580,
+      "sha256": "300b866a6251887cbd30b18438e123b2fa524315edbf8e2996a01acb4ecac91e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/forgeconfigapiport.toml"
+    },
+    {
+      "path": "config/golemoverhaul.jsonc",
+      "size": 212,
+      "sha256": "c1936d6bdb9c5bf80775f48c6a17348ad8a915189738b85c5526d0a75a7ba5c8",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/golemoverhaul.jsonc"
+    },
+    {
+      "path": "config/hardcorerevival-common.toml",
+      "size": 2174,
+      "sha256": "10ac6647bacbab111dd510d53f16a822226526466ea226075d2b9237ea7120ac",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/hardcorerevival-common.toml"
+    },
+    {
+      "path": "config/hidehud-client.json",
+      "size": 1869,
+      "sha256": "16c703401d6c6f456d672bbba2f3c134d72f3000a2f07418c93439630bb77389",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/hidehud-client.json"
+    },
+    {
+      "path": "config/hidehud_external_overlays.json",
+      "size": 1051,
+      "sha256": "22d7b48ac6b9cec7b06f2e6e44c820df257e660ec280122fb74c4edede2d42de",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/hidehud_external_overlays.json"
+    },
+    {
+      "path": "config/homeostatic-client.toml",
+      "size": 1321,
+      "sha256": "f8069f4119faffa28190fe783a230826ea38f80f8ce5f1bf82c2cf9b43f7507c",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/homeostatic-client.toml"
+    },
+    {
+      "path": "config/homeostatic-common.toml",
+      "size": 601,
+      "sha256": "f039b059ca2a1edcf8caccad38d673f19fa2f02ddd204df42bec0d53350e19aa",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/homeostatic-common.toml"
+    },
+    {
+      "path": "config/immersive_aircraft.json",
+      "size": 1644,
+      "sha256": "c95b70d78767ec05649668c933d9ab3bebac2a1baef6dee17769aab72e2a81c4",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/immersive_aircraft.json"
+    },
+    {
+      "path": "config/immersive_furniture.json",
+      "size": 458,
+      "sha256": "7f4ba2f28decbf7b7f701473ba49d1fd8f1f7412a0767d9b93f1f25ee499a90c",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/immersive_furniture.json"
+    },
+    {
+      "path": "config/immersive_machinery.json",
+      "size": 216,
+      "sha256": "ca24e50fabfae0ba63e50ed786ec5674d725db94f8ee064cef53f0db49153d69",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/immersive_machinery.json"
+    },
+    {
+      "path": "config/immersiveui.yaml",
+      "size": 1350,
+      "sha256": "534f2120968484ac5a3a13aa0cb16eedf8c938bcf8476b657074a6e6ddd75328",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/immersiveui.yaml"
+    },
+    {
+      "path": "config/indium-renderer.properties",
+      "size": 115,
+      "sha256": "644dcb10ef6343a6fb8ca66cd2c8b3d89c1b8a069fa24be8866f0cb7b1a4832e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/indium-renderer.properties"
+    },
+    {
+      "path": "config/ingameime.json",
+      "size": 102,
+      "sha256": "a691efb5262d0b4f56be1a537066f198f55cdfcc61b5fac14d3550e846f89ece",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/ingameime.json"
+    },
+    {
+      "path": "config/inventorysorter/blacklist.json5",
+      "size": 478,
+      "sha256": "d86f2e98e61aefbf1feee14c4af51883291fcdbb6e9377ed0265f941c5e6a2ff",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/inventorysorter/blacklist.json5"
+    },
+    {
+      "path": "config/inventorysorter/config.json5",
+      "size": 608,
+      "sha256": "dc1c44c5e5b3ba31669b093ab1b9a3ef878d5a2eceb6874065b3ff31b1c1ba6d",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/inventorysorter/config.json5"
+    },
+    {
+      "path": "config/itemphysiclite-client.json",
+      "size": 308,
+      "sha256": "e0ab9dbd2ac5ae54053431f22cfd56c0a49f438a3a313e2e40641351477d65ce",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/itemphysiclite-client.json"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "size": 191,
+      "sha256": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jade/hide-blocks.json"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "size": 325,
+      "sha256": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jade/hide-entities.json"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "size": 1016,
+      "sha256": "5c989f555d58b605968809e31982ee1fc3c392ed243fb2d2dfa65512a4c621c9",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jade/jade.json"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "size": 1807,
+      "sha256": "da4b3adb782315d889fc1fa1ae3fabc2f5737ca3599f05f98a77014aa9fbc25c",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jade/plugins.json"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "size": 1672,
+      "sha256": "038655ed2171b625eb7b01568259475ce9af6e423c33b700079fc7cb9b7dc06b",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jade/sort-order.json"
+    },
+    {
+      "path": "config/jecharacters.json",
+      "size": 325,
+      "sha256": "be42cd61fc8b291b3e1b89dc37888198fabd75f2e8cf05999c3193e8136273a5",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jecharacters.json"
+    },
+    {
+      "path": "config/jei-server.properties",
+      "size": 374,
+      "sha256": "01476cbcba114011df19b5663cf228251d1889aa83cac0b2e9317d5e3c3ae2e7",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei-server.properties"
+    },
+    {
+      "path": "config/jei/blacklist.json",
+      "size": 19,
+      "sha256": "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei/blacklist.json"
+    },
+    {
+      "path": "config/jei/jei-client.ini",
+      "size": 11749,
+      "sha256": "19f3b7a21f43adb69068520734c8cf2ae3ff1fd7c6aad466654d0518bc89a1da",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei/jei-client.ini"
+    },
+    {
+      "path": "config/jei/jei-colors.ini",
+      "size": 1355,
+      "sha256": "37ac7d250a69357afb14cbb7c7d3c67310c208bc9315a2f7f348f51853fe5e83",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei/jei-colors.ini"
+    },
+    {
+      "path": "config/jei/jei-debug.ini",
+      "size": 888,
+      "sha256": "c2791c9f6f1426b60e2ba0a9d57d1b70e092fa49f29f5a09350a9421d614baf1",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei/jei-debug.ini"
+    },
+    {
+      "path": "config/jei/jei-mod-id-format.ini",
+      "size": 477,
+      "sha256": "6af091efbd8c5000e45a48db5957c566dbda6d4323c2ca1f3ca95c29c2bf4b0a",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei/jei-mod-id-format.ini"
+    },
+    {
+      "path": "config/jei/recipe-category-sort-order.ini",
+      "size": 416,
+      "sha256": "dc749098a9bc457c1872a1838ac0d616d0e3de8c859205471a585a46cdcb24ca",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/jei/recipe-category-sort-order.ini"
+    },
+    {
+      "path": "config/libgui.json5",
+      "size": 101,
+      "sha256": "6814fc05aa8d6664712b056cfd6cb51cb4bafeabe3f274b9cf5e19e27eff406d",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/libgui.json5"
+    },
+    {
+      "path": "config/lithium.properties",
+      "size": 430,
+      "sha256": "76765e8e5ff8e927d80beb0739aababcf36e7babfd94262f2afece256cc5cd2e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/lithium.properties"
+    },
+    {
+      "path": "config/lithostitched.json",
+      "size": 284,
+      "sha256": "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/lithostitched.json"
+    },
+    {
+      "path": "config/magnumtorch-server.toml",
+      "size": 11540,
+      "sha256": "3d3f68cbe0b6a7aa78c6b0ab0b7a8ac58e24489cff3be0253549876b248dff0a",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/magnumtorch-server.toml"
+    },
+    {
+      "path": "config/map_atlases-client.json",
+      "size": 1755,
+      "sha256": "e7616e3ddf9eb233d7b8c76b0f855d5bcb3d030e189eaedd76e88eedea438446",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/map_atlases-client.json"
+    },
+    {
+      "path": "config/map_atlases-common.json",
+      "size": 755,
+      "sha256": "70a7f9cafaef3861f404c70128f6b54df14338f55d13607450bce652e7fad4c8",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/map_atlases-common.json"
+    },
+    {
+      "path": "config/midnightlib.json",
+      "size": 34,
+      "sha256": "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/midnightlib.json"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "size": 4466,
+      "sha256": "0519b82afd5db2c021636dd95e1521829408d6fcf32022b4d61561ae8b0a7bee",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/modernfix-mixins.properties"
+    },
+    {
+      "path": "config/modmenu.json",
+      "size": 814,
+      "sha256": "748cb550ed31f0d7f2a8faf26cd0c659826ae10cfabc4a89eee7d32eed98f157",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/modmenu.json"
+    },
+    {
+      "path": "config/moonlight-client.json",
+      "size": 286,
+      "sha256": "c40386376fc147c5ac73a3f8a125c2561f410bd7c6e13b8a61d99dc0e69d6176",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/moonlight-client.json"
+    },
+    {
+      "path": "config/moonlight-common.json",
+      "size": 340,
+      "sha256": "2a747181a8b9a1a1201bbd85611e76e0794b178351c5bb711b7f1e3856cff05e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/moonlight-common.json"
+    },
+    {
+      "path": "config/naturalist.json",
+      "size": 951,
+      "sha256": "401634223b8d7ef003469ea4a00b267d8ae6624622c0c831a7de10925adb9b0c",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/naturalist.json"
+    },
+    {
+      "path": "config/naturescompass.json",
+      "size": 2865,
+      "sha256": "e80fea0ce55921b76930f2ee0a8e838bb2cb0d84fa03802182c9960cfa706e50",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/naturescompass.json"
+    },
+    {
+      "path": "config/notenoughanimations.json",
+      "size": 3275,
+      "sha256": "e90ad037b9a61cadd41e2fdb0e0d554e81169413615b652ec20e5e71e072533c",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/notenoughanimations.json"
+    },
+    {
+      "path": "config/obscuria/obscure_tooltips-client.toml",
+      "size": 5372,
+      "sha256": "c58e5687e2eae3941cb72bd36cd37b8e5209643dcf516563826ac7d9c845c3f8",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/obscuria/obscure_tooltips-client.toml"
+    },
+    {
+      "path": "config/overflowingbars-client.toml",
+      "size": 3107,
+      "sha256": "870410029409245379ca0129b78acd6dc2659d89e3c263a5a802641d019e880b",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/overflowingbars-client.toml"
+    },
+    {
+      "path": "config/pack_updater_probe.json",
+      "size": 44,
+      "sha256": "222d51b2441e5ba221eacdbcf40255a2056ce159ca08e39136a8228358e3b4fd",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/pack_updater_probe.json"
+    },
+    {
+      "path": "config/packetfixer.properties",
+      "size": 488,
+      "sha256": "4ca604c5fbcc2e21cc0f8be9138f285a0adcb4103eb16d5f3786eeb5eb2d6072",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/packetfixer.properties"
+    },
+    {
+      "path": "config/particle_core_config.toml",
+      "size": 361,
+      "sha256": "9f78cd6740c669aceea023504efd2e600168af4bb41c2f0b12caa9988384b609",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/particle_core_config.toml"
+    },
+    {
+      "path": "config/particle_core_disabled_optimizations_v2.json",
+      "size": 1758,
+      "sha256": "b7bc203723d72ea4be656397987c2994ead752d99677f003a8d2fd077f4a2e2a",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/particle_core_disabled_optimizations_v2.json"
+    },
+    {
+      "path": "config/presencefootsteps/userconfig.json",
+      "size": 427,
+      "sha256": "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/presencefootsteps/userconfig.json"
+    },
+    {
+      "path": "config/repurposed_structures.json",
+      "size": 88,
+      "sha256": "14e4fe1ded11fa49bfc3479a8e7efdda0e5bc7333d6c9723b44c87306619d8ab",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/repurposed_structures.json"
+    },
+    {
+      "path": "config/rightclickharvest.json5",
+      "size": 608,
+      "sha256": "a711d3b8de2fbac816c6e2d16be6d5eb7a92b82e4fe5fc5cc2b634b2a18b8b29",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/rightclickharvest.json5"
+    },
+    {
+      "path": "config/sereneseasons/fertility.toml",
+      "size": 481,
+      "sha256": "1e89c1594e8dd04ba8985940e56893f378fab17d215120b01a11a86cc5fa5ba5",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/sereneseasons/fertility.toml"
+    },
+    {
+      "path": "config/sereneseasons/seasons.toml",
+      "size": 6746,
+      "sha256": "ba12fc898d06cebc1e92cbb28714980cc15352f0982d1d6fd5a8ac72c141f2b5",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/sereneseasons/seasons.toml"
+    },
+    {
+      "path": "config/serilum/collective.json",
+      "size": 3147,
+      "sha256": "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/serilum/collective.json"
+    },
+    {
+      "path": "config/serilum/healingcampfire.json",
+      "size": 2932,
+      "sha256": "e8a67898f08b64faa5ab0bcc8aa5c0df327f11b3209a07603335834537cf7eb7",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/serilum/healingcampfire.json"
+    },
+    {
+      "path": "config/skinlayers.json",
+      "size": 497,
+      "sha256": "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/skinlayers.json"
+    },
+    {
+      "path": "config/smallships-client.toml",
+      "size": 1771,
+      "sha256": "cc5d657175bf3f9a1c1d1995a14e06d0e07ad6a25b24bece93284f3b8bdd9c6a",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/smallships-client.toml"
+    },
+    {
+      "path": "config/smallships-common.toml",
+      "size": 6233,
+      "sha256": "53e525dcb090cee4290c64650a228c26cd9d4c1d6cab5273f28e81de30e3e598",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/smallships-common.toml"
+    },
+    {
+      "path": "config/smallships-server.toml",
+      "size": 12863,
+      "sha256": "64fa9a2160693cddac5a27cf826ea84b0303cc994b2a2543849c93a38a830f93",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/smallships-server.toml"
+    },
+    {
+      "path": "config/sodium-extra.properties",
+      "size": 360,
+      "sha256": "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sodium-extra.properties"
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "size": 265,
+      "sha256": "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sodium-mixins.properties"
+    },
+    {
+      "path": "config/sodiumdynamiclights-client.toml",
+      "size": 654,
+      "sha256": "b629588821be0259aef93202f21cbad87b37a39bcb684f90e66eb0805df57463",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sodiumdynamiclights-client.toml"
+    },
+    {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "size": 4831,
+      "sha256": "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sound_physics_remastered/occlusion.properties"
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "size": 4713,
+      "sha256": "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sound_physics_remastered/reflectivity.properties"
+    },
+    {
+      "path": "config/sound_physics_remastered/sound_rates.properties",
+      "size": 76068,
+      "sha256": "d1b558d63bfd2fb8479496b415f1868e8c3b15efaaf423cb3e9bb9e9093c52c2",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sound_physics_remastered/sound_rates.properties"
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "size": 5104,
+      "sha256": "505aa6b676559ea654f9998b04152b2f441a08e098aae2cecc727e66058baae8",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/sound_physics_remastered/soundphysics.properties"
+    },
+    {
+      "path": "config/spice-of-life-fabric-flavor.json",
+      "size": 288,
+      "sha256": "06b2cd3fb7b536cd59ded5195d1f18488e59030bb25b304dd256aa7daac0bb10",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/spice-of-life-fabric-flavor.json"
+    },
+    {
+      "path": "config/spyglass-improvements/settings.json",
+      "size": 178,
+      "sha256": "33d7c69c71d5f19d3055e454f69541a0c1d663cb8d9a3f8dba391ddf10b658e5",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/spyglass-improvements/settings.json"
+    },
+    {
+      "path": "config/supplementaries-client.json",
+      "size": 3655,
+      "sha256": "d354b0a9a544c544ce02eea3b68655d691089e65ffde65eef9b2757f8e0c4c67",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/supplementaries-client.json"
+    },
+    {
+      "path": "config/supplementaries-common.json",
+      "size": 10209,
+      "sha256": "f768eb4b7bdb54b3f328db17f9aeb7553edebbdc5cd4c216ea859434942d6ce3",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/supplementaries-common.json"
+    },
+    {
+      "path": "config/tectonic.json",
+      "size": 1266,
+      "sha256": "0c51dcc09c6e83c3f799ceb62863808b6839883cfd592a5616be450b10e2371e",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/tectonic.json"
+    },
+    {
+      "path": "config/tips.json",
+      "size": 291,
+      "sha256": "d2bb421105d8f163c9d970e7c792bf8c42f90c59c9da1f80c199617976ac0678",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/tips.json"
+    },
+    {
+      "path": "config/toms_storage.json",
+      "size": 328,
+      "sha256": "9d8618b1e931bb01dcd78cd3058428eef19e97483c67aaf25d49dfb96b9f634c",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/toms_storage.json"
+    },
+    {
+      "path": "config/trade_cycling/trade_cycling.properties",
+      "size": 39,
+      "sha256": "5610bec5a681bd00da2bd273f7eadc1cc03864b1059461860b8ece325db9341d",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/trade_cycling/trade_cycling.properties"
+    },
+    {
+      "path": "config/tradingpost-server.toml",
+      "size": 994,
+      "sha256": "ffc6401999086b6eaffaa1f43e1f554e067e3da004e5a07db0bbd9bad1df3869",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/tradingpost-server.toml"
+    },
+    {
+      "path": "config/transition.json",
+      "size": 62,
+      "sha256": "6c0060c7301372bbc414f86a139b383e34fb620f0621badd71bb19efc3f26767",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/transition.json"
+    },
+    {
+      "path": "config/travelerstitles-fabric-1_20.toml",
+      "size": 726,
+      "sha256": "539e5dc2f37d4be21e352947d6a3db35e3e06e11feeb5a8e3bb2a8d837585913",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/travelerstitles-fabric-1_20.toml"
+    },
+    {
+      "path": "config/trender.json",
+      "size": 44,
+      "sha256": "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/trender.json"
+    },
+    {
+      "path": "config/veinmining-client.toml",
+      "size": 1034,
+      "sha256": "e36def8098147c8b424aab7b7eb17819ca399be1b08609c1a923b3ef3c434ec1",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/veinmining-client.toml"
+    },
+    {
+      "path": "config/veinmining-common.toml",
+      "size": 1070,
+      "sha256": "c16098fef3317aff90f5e479f39463e31ba1da0488569160ed6f02505b2e43fa",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/veinmining-common.toml"
+    },
+    {
+      "path": "config/veinmining-server.toml",
+      "size": 3097,
+      "sha256": "040bc1c9e3180be5a12b808312332ed9f5167148d1336b0a0a2bd411469943e6",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/veinmining-server.toml"
+    },
+    {
+      "path": "config/visuality.json",
+      "size": 1142,
+      "sha256": "88d657f8162309d18cd50a9d38b6e166b00e36c8ed9f69f5637067e0b1523427",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/visuality.json"
+    },
+    {
+      "path": "config/watut-client.toml",
+      "size": 3192,
+      "sha256": "1ad8015d984926deaba0a085a38486c69e07ae0e8867b6b73d31f4e688ceb8df",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/watut-client.toml"
+    },
+    {
+      "path": "config/watut-common.toml",
+      "size": 140,
+      "sha256": "4e916f8368d68b41ed164121046d5cfd555141e24c6856b2fd6c5b3498b554fa",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/watut-common.toml"
+    },
+    {
+      "path": "config/watut-item-arm-adjustments.json",
+      "size": 3367,
+      "sha256": "543e09f71cda1d97d238ac4150e43e50868cf781027c88d68fc714f261d88982",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/watut-item-arm-adjustments.json"
+    },
+    {
+      "path": "config/watut-server.toml",
+      "size": 2875,
+      "sha256": "3cc6774fc44680aa235dc20d7a18ba216927d0889a49c8c37f2f6f0ef03cc81d",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/watut-server.toml"
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "size": 6669,
+      "sha256": "3bc5ce96bdc26a652ac888aa1cec521473122982da4dc9c20bc2b163481f1bf1",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/waystones-common.toml"
+    },
+    {
+      "path": "config/whitenoise-client.toml",
+      "size": 141,
+      "sha256": "b1ac84f15314c3c2a0d011e93285c7f839eab16adfde698517da1b32f71ff22b",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/whitenoise-client.toml"
+    },
+    {
+      "path": "config/yacl.json5",
+      "size": 35,
+      "sha256": "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/config/yacl.json5"
+    },
+    {
+      "path": "config/yigd.json",
+      "size": 6326,
+      "sha256": "07605d953a96980e9c609dc0bb16601e88d5f3dd835843a7cf6510e96feb108e",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/config/yigd.json"
+    },
+    {
+      "path": "mods/3D皮肤层_skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
+      "size": 1914357,
+      "sha256": "727dfb08a3d102ee5ce7f1fe5adca8d763ec47a6b2a489fbffba5884b890b1fe",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/zV5r3pPn/versions/JzJIXHNT/skinlayers3d-fabric-1.11.4-mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/JEI物品管理器_jei-1.20.1-fabric-15.49.0.200.jar",
+      "size": 1696380,
+      "sha256": "9cb19f231edb424affa0a992993c88d6bdf0e111f6a7f7c8cc5e714527af23ff",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/px4ZUY8R/jei-1.20.1-fabric-15.49.0.200.jar"
+      ]
+    },
+    {
+      "path": "mods/Reese的钠视频界面_reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
+      "size": 77304,
+      "sha256": "627b6b90e30d18de49dd8960afd5c8b530cf2c6f21b248d14a848d1023ff0bec",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Bh37bMuy/versions/Rc9pkPug/reeses_sodium_options-1.7.2%2Bmc1.20.1-build.101.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的丛林神殿优化_YungsBetterJungleTemples-1.20-Fabric-2.0.5.jar",
+      "size": 947293,
+      "sha256": "44bee20e7f512d84686ec536ac8dd6bd07811b8e64d00ea48c470c93dd5e29e8",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/z9Ve58Ih/versions/6LPrzuB0/YungsBetterJungleTemples-1.20-Fabric-2.0.5.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的地牢优化_YungsBetterDungeons-1.20-Fabric-4.0.4.jar",
+      "size": 944170,
+      "sha256": "6c69fd0316c448cf9c70b72dbea424a85be881f9adc3e7a56e8f0b08e3611fff",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/o1C1Dkj5/versions/nidyvq2m/YungsBetterDungeons-1.20-Fabric-4.0.4.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的沙漠神殿优化_YungsBetterDesertTemples-1.20-Fabric-3.0.3.jar",
+      "size": 1063786,
+      "sha256": "790e31c2a19194b81ca0dc134694a5b9f935c5c19c50aadcfb4f90a613c19bff",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/XNlO7sBv/versions/1Z9HNWpj/YungsBetterDesertTemples-1.20-Fabric-3.0.3.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的沼泽小屋优化_YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar",
+      "size": 307196,
+      "sha256": "7a1a22be9503bb7556e86eb4471a50acd618fc88590d54164d3599c9fdba94e8",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/t5FRdP87/versions/lYpHN3iF/YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的海底神殿优化_YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar",
+      "size": 1165832,
+      "sha256": "3013484bceee72540a1eb76d403a0c36db0fd6d99a1e1b5a398b37ca50f27fb2",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/3dT9sgt4/versions/4c00pjbt/YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的矿井优化_YungsBetterMineshafts-1.20-Fabric-4.0.4.jar",
+      "size": 621495,
+      "sha256": "0a4657689217339a1f6079a2d9dda03f6d01beacac59c14e093ded3357db2b86",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/HjmxVlSr/versions/qLnQnqXS/YungsBetterMineshafts-1.20-Fabric-4.0.4.jar"
+      ]
+    },
+    {
+      "path": "mods/YUNG的要塞优化_YungsBetterStrongholds-1.20-Fabric-4.0.3.jar",
+      "size": 611598,
+      "sha256": "122b74d59629bf755663263a4ce43e58a5d13b74e67bea332d44a9bedb51b74a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/kidLKymU/versions/yV6hn0bB/YungsBetterStrongholds-1.20-Fabric-4.0.3.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Balm库_balm-fabric-1.20.1-7.3.44.jar",
+      "size": 576169,
+      "sha256": "b84e2a370908fd636cdea69f589c6dfcbd33057d8fc26c79708a87d98251df5d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/MBAkmtvl/versions/R0jLIYXC/balm-fabric-1.20.1-7.3.44.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Cardinal组件_cardinal-components-api-5.2.3.jar",
+      "size": 228709,
+      "sha256": "ff1e33adde43c3e01f7e9a673cbb7f3a75453e769f80a38b057653475e296aa2",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/K01OU20C/versions/Ielhod3p/cardinal-components-api-5.2.3.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Collective库_collective-1.20.1-8.86.jar",
+      "size": 1131568,
+      "sha256": "7dbde8752120fe344d21cb47886258150c19ca14b3e2269094f96e5c5f0ae6b9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/e0M1UDsY/versions/MCVhyqdJ/collective-1.20.1-8.86.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Coro工具库_coroutil-fabric-1.20.1-1.3.7.jar",
+      "size": 2392617,
+      "sha256": "a97d58b44cf1ce8cf4fa8fded9c3c574ef1dd95e7fbb073f854e7fbce9c588b3",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/rLLJ1OZM/versions/7tRnsYkP/coroutil-fabric-1.20.1-1.3.7.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】GeckoLib动画库_geckolib-fabric-1.20.1-4.8.4.jar",
+      "size": 969016,
+      "sha256": "ee8495a8db7a83aa63e8ef248d4eadda665ff57c5911b8e59fd608806137baa6",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/SD2lOScS/geckolib-fabric-1.20.1-4.8.4.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】GlitchCore库_GlitchCore-fabric-1.20.1-0.0.1.1.jar",
+      "size": 322107,
+      "sha256": "fb7e7d4235cabf8395478bc42aef6bbfdbbef8951ddf1f70f73719e0b24c99cc",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/s3dmwKy5/versions/25HLOiOl/GlitchCore-fabric-1.20.1-0.0.1.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Jam工具库_jamlib-fabric-1.3.6+1.20.1-patch.1.jar",
+      "size": 240638,
+      "sha256": "1f450f1d2ec041014f7892515a010842b700d17ca8bf92674b014a1cce5244f2",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/IYY9Siz8/versions/wdcx00dY/jamlib-fabric-1.3.6%2B1.20.1-patch.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Kotlin语言支持_fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "size": 8142878,
+      "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Lithostitched_lithostitched-fabric-1.20.1-1.4.12.jar",
+      "size": 492342,
+      "sha256": "2b6a0ccbf9b7ef10f6fc5d9a885a2787e1ea7e978ca8f62cefa81a7c181afb06",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/XaDC71GB/versions/f9bClSa7/lithostitched-fabric-1.20.1-1.4.12.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Midnight库_midnightlib-fabric-1.9.3+1.20.1.jar",
+      "size": 59401,
+      "sha256": "0076f2fbd47c1a13df7ed83a7a4058a488d1cab0dd2c44373cfdb3a5c6c35629",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/codAaoxh/versions/rXX4FCV8/midnightlib-fabric-1.9.3%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Platform库_Platform-fabric-1.20.1-1.4.2.jar",
+      "size": 1052235,
+      "sha256": "663fee863f188cc72a7a0136842ed11a8a2629949c768dce20c69514ca81fe58",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/i6fiqm5y/versions/vghFfekW/Platform-fabric-1.20.1-1.4.2.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Resourceful库_resourcefullib-fabric-1.20.1-2.1.29.jar",
+      "size": 431646,
+      "sha256": "2543d76f4f440d4401dccf7675f836381260919f0ac884e2696ae67e600adeeb",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/G1hIVOrD/versions/UOdaYbhh/resourcefullib-fabric-1.20.1-2.1.29.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】Resourceful配置_resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+      "size": 135078,
+      "sha256": "f8fbad0b2ab07ccaffce53a9d835601b41ab013af8a501af4de56b3958d1182a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/M1953qlQ/versions/2gStMKhM/resourcefulconfig-fabric-1.20.1-2.1.3.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】书架_Bookshelf-Fabric-1.20.1-20.2.15.jar",
+      "size": 315041,
+      "sha256": "bfdcaea401be95943503cce660a68add5e8cdc08a2a8112b1d80dd63d7d63766",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/uy4Cnpcm/versions/A4nZEDyK/Bookshelf-Fabric-1.20.1-20.2.15.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】冰山_Iceberg-1.20.1-fabric-1.1.25.jar",
+      "size": 119018,
+      "sha256": "f142f15b72e36225b9828e5f44e8453e54a26a57048b12fe49ab8fb6476793f8",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/5faXoLqX/versions/AiO84cp2/Iceberg-1.20.1-fabric-1.1.25.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】创意核心_CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
+      "size": 1207558,
+      "sha256": "8326cccb37829ff1a04eadb6d605fc417226a8ce0d76f4f135550fcea3fccb7b",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/OsZiaDHq/versions/6RGWec5b/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】基础接口_fabric-api-0.92.12+1.20.1.jar",
+      "size": 2137232,
+      "sha256": "4197ff4fbdac13cffccd267c1bc59e9fbabb2b5683a9d5f8023f4b5ea16a1c1e",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/rvI2dfzR/fabric-api-0.92.12%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】搜索框架_Searchables-fabric-1.20.1-1.0.3.jar",
+      "size": 80283,
+      "sha256": "f32e0b0c9bebc99944ddc6a9dba8f8336af666aaba151c6839b8353a2acdd53a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/fuuu3xnx/versions/eh4IBlu2/Searchables-fabric-1.20.1-1.0.3.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】月光库_moonlight-1.20-2.16.39-fabric.jar",
+      "size": 1395177,
+      "sha256": "e2459aad16e72c07c9ce9e5f07630c1624fc2132b7572d48b114ea77406a1ec9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/twkfQtEc/versions/AHGZEddk/moonlight-1.20-2.16.39-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】架构接口_architectury-9.2.14-fabric.jar",
+      "size": 585207,
+      "sha256": "bd7a7032bedb2ff96c6991a846a44c857336a51442a105f5859017e8ba9d1321",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WbL7MStR/architectury-9.2.14-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】界面框架_fragmentum-5.4.0+1.20.1-fabric.jar",
+      "size": 9701162,
+      "sha256": "9a164effd23097b13c28ee1e241bb05943c5490492fe736cc17c04d81f0005ce",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/49C5QgTK/versions/GYt8wsOl/fragmentum-5.4.0%2B1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】章鱼库_OctoLib-FABRIC-0.5.0.1+1.20.1.jar",
+      "size": 424020,
+      "sha256": "cfa75c8b7ca08a175332ea66a427e95748389de019a6fcf7fc5852b104ffcc51",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/RH2KUdKJ/versions/5UfjvE8g/OctoLib-FABRIC-0.5.0.1%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】结构工具接口_YungsApi-1.20-Fabric-4.0.6.jar",
+      "size": 1396331,
+      "sha256": "26b6dc81f876aabf3d53ead59e5908a8b0f5434d46c150cfd376c027ac54053e",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Ua7DFN59/versions/lscV1N5k/YungsApi-1.20-Fabric-4.0.6.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】谜题库_PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "size": 1084883,
+      "sha256": "ed24c24a1453edd183806e074527e8c85cc8397e6ccfcbec8e227fa32b24f92c",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/QSW0oJPl/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】配置框架_fzzy_config-0.7.7+1.20.1.jar",
+      "size": 2395040,
+      "sha256": "719e2b5faa36104551f8f49e1c5f9189f8dcac65fcb648d61e1bae4d41aea1fa",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/hYykXjDp/versions/JHYH0fYB/fzzy_config-0.7.7%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/【前置】饰品栏_trinkets-3.7.2.jar",
+      "size": 238532,
+      "sha256": "a6f11a4206c1285cd260a60d9bfe9cefa9914d2190d08b3c52050f42044b53b3",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/5aaWibi9/versions/AHxQGtuC/trinkets-3.7.2.jar"
+      ]
+    },
+    {
+      "path": "mods/万用皮肤补丁_CustomSkinLoader_Universal-15.1.jar",
+      "size": 222917,
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar"
+      ]
+    },
+    {
+      "path": "mods/不死图腾护符_charmofundying-fabric-6.5.0+1.20.1.jar",
+      "size": 402847,
+      "sha256": "04c9dac42ebcedbc47c8f26fca43feaeaa0ed88eb4e7f40dabc9213028f3d934",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/b5GyyYkp/versions/bRynnjen/charmofundying-fabric-6.5.0%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/世界生成计算优化_noisium-fabric-2.3.0+mc1.20-1.20.1.jar",
+      "size": 214902,
+      "sha256": "266ef6f28ee69f91acce6ca991121c21f2944e76f366475778347d90d33b491d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/KuNKN7d2/versions/erSJnRcq/noisium-fabric-2.3.0%2Bmc1.20-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/交易刷新_trade-cycling-fabric-1.20.1-1.0.7.jar",
+      "size": 401083,
+      "sha256": "0790d457e03ca02456fab6e49d2f3791954d9ca1ae063f935e007cb2a2ccec3a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/qpPoAL6m/versions/9Vwmj6aI/trade-cycling-fabric-1.20.1-1.0.7.jar"
+      ]
+    },
+    {
+      "path": "mods/交易站_TradingPost-v8.0.2-1.20.1-Fabric.jar",
+      "size": 115067,
+      "sha256": "19b413b4bb639d39e32b0f5d2857f10f1788e9e7defa1d1780ae8f4fdd634cbc",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/8pcjMDgj/versions/Xc6BwCFB/TradingPost-v8.0.2-1.20.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/传送石碑_waystones-fabric-1.20.1-14.1.21.jar",
+      "size": 538364,
+      "sha256": "6625d013cc1a13fcd2eb73acebbd21603441618f77087ebb5e96df4793f1ae2a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/LOpKHB2A/versions/LcO5SBoa/waystones-fabric-1.20.1-14.1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/傀儡革新_golemoverhaul-fabric-1.20.1-1.1.1.jar",
+      "size": 1026612,
+      "sha256": "ba5a15b5385b310028e9fd78c8e19cb51f0a34a803a94c90a0fa904e777d62a3",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/qEYs2G9A/versions/XuHRmkJS/golemoverhaul-fabric-1.20.1-1.1.1.jar"
+      ]
+    },
+    {
+      "path": "mods/光影加载器_iris-1.7.6+mc1.20.1.jar",
+      "size": 2726899,
+      "sha256": "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/农夫乐事重织_FarmersDelight-1.20.1-2.5.7+refabricated.jar",
+      "size": 6117761,
+      "sha256": "7f5c6cf0e05f66c11925c6e1e66c513fa4f9660a742e38762c929b3ca37de2d9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/7vxePowz/versions/7H1g1o5h/FarmersDelight-1.20.1-2.5.7%2Brefabricated.jar"
+      ]
+    },
+    {
+      "path": "mods/农夫配方查询_JustEnoughFarmersRecipes-1.20.1-1.0.1.jar",
+      "size": 39786,
+      "sha256": "c38fdb6a8aed188ad36ddb4f985ec555ba0dafed33cbbbca9b8fd0a66df694b6",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/fQhRIhD6/versions/lwPWnTqJ/JustEnoughFarmersRecipes-1.20.1-1.0.1.jar"
+      ]
+    },
+    {
+      "path": "mods/动态光源_sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
+      "size": 652650,
+      "sha256": "9de7f31d4e44d8564c31cdbf51a03042a8092f4c7a502f84934017cee3597dde",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/PxQSWIcD/versions/EYnKyLWV/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/动态准星_dynamiccrosshair-9.10+1.20.1-fabric.jar",
+      "size": 510805,
+      "sha256": "b94c7099c91602b700b15bf81bf5eb7c8acb37ae5e9c7601df0510986bd68f87",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/ZcR9weSm/versions/kiEtbqAW/dynamiccrosshair-9.10%2B1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/动态准星兼容_dynamiccrosshaircompat-4.4+1.20.1-fabric.jar",
+      "size": 413085,
+      "sha256": "cac81150919f82a0cd6da2c1a650bcaed577628a8e5d8dd2d3cee9b1135f445d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/EwPIWPJ9/versions/LoPpHvOA/dynamiccrosshaircompat-4.4%2B1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/动物喂养槽_animal_feeding_trough-1.1.0+1.20.1.jar",
+      "size": 237378,
+      "sha256": "4c39afc711918fae23ea46cb5c71c08d08ccabcba88b4ce7aba9d614c4ed5146",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/bRFWnJ87/versions/WkJeqkhZ/animal_feeding_trough-1.1.0%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/卓越火炬_MagnumTorch-v8.0.2-1.20.1-Fabric.jar",
+      "size": 81084,
+      "sha256": "ae2ba8323a90aabdad85bd136912a83ca5005253af27366d3357f04bf6f04fe1",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/jorDmSKv/versions/JCiAyLV3/MagnumTorch-v8.0.2-1.20.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/原版修订_amendments-1.20-2.2.6-fabric.jar",
+      "size": 1281333,
+      "sha256": "d935f9e0b8243571e38043d964ee88a44ff555ba6fb9fb8fc73d0df90b34727e",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/6iTJugQR/versions/Rk9Vg3PM/amendments-1.20-2.2.6-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/可视性_visuality-0.7.1+1.20.jar",
+      "size": 67302,
+      "sha256": "f95afc78d944a06f807c683f5959878d8214d775cd81ecbbbc076fc43763202a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/rI0hvYcd/versions/uhvQD6Ny/visuality-0.7.1%2B1.20.jar"
+      ]
+    },
+    {
+      "path": "mods/右键收获_rightclickharvest-fabric-4.6.1+1.20.1.jar",
+      "size": 287561,
+      "sha256": "d4496d4df98083e64af435d8d0f8d5bf03bf94d5c2a2112029282a6c795f6d6e",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Cnejf5xM/versions/oTHOQtgH/rightclickharvest-fabric-4.6.1%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/地图册_map_atlases-1.20-6.0.20-fabric.jar",
+      "size": 734187,
+      "sha256": "184c1eb8c53c8ece0527b065f6e674ab7f0869ef75f34f369d525d5d2f0a83d3",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/C255PPUX/versions/vVuqrskW/map_atlases-1.20-6.0.20-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/均衡饮食_diet-fabric-2.1.1+1.20.1.jar",
+      "size": 668271,
+      "sha256": "3135b892d8ba48fe409550a4098dae209e2049d083d9c9b2d691d2b37bb32246",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/SsIkH9rZ/versions/ZHwy8qdO/diet-fabric-2.1.1%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/大地景观_Terralith_1.20.x_v2.5.4.jar",
+      "size": 3156901,
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar"
+      ]
+    },
+    {
+      "path": "mods/小船_smallships-2.0.2-fabric-1.20.1.jar",
+      "size": 3290822,
+      "sha256": "ae923c8e6941487edf5d9f2d6fe99d97c599d0cec21a2cacee9c0d8f84de2dbf",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/rGWEHQrP/versions/EVC4lV4p/smallships-2.0.2-fabric-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/彩色粉笔附加_chalk-colorful-addon-2.1.1.jar",
+      "size": 60640,
+      "sha256": "bf184e44ceb222e0831912acc2e26a17b7358e93162b60776dd646cf3780bbef",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/VPJS28NH/versions/gvVFiwqG/chalk-colorful-addon-2.1.1.jar"
+      ]
+    },
+    {
+      "path": "mods/截图到剪贴板_screenshot-to-clipboard-1.0.9-fabric.jar",
+      "size": 16539,
+      "sha256": "31dfd3703a75c8188f2e22b93a6aef62d18a753bbb0ef2f8ed12ffc5704a3d08",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/1KiJRrTg/versions/1.0.9%2Bfabric/screenshot-to-clipboard-1.0.9-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/扩展状态条显示_OverflowingBars-v8.0.1-1.20.1-Fabric.jar",
+      "size": 73821,
+      "sha256": "7be2d39a702b02e8eb85a68390e4e0f9e3383f794956edc3147b4a830dd2e21e",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/XD7XOrAF/versions/oswQSU19/OverflowingBars-v8.0.1-1.20.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/探险者指南针_ExplorersCompass-1.20.1-2.6.0-fabric.jar",
+      "size": 179781,
+      "sha256": "1d983c60262329c062acd2a191c3b5d4fcd5405c032a87609d18ab0d22851f07",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/RV1qfVQ8/versions/qD2j03H6/ExplorersCompass-1.20.1-2.6.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/提示_Tips-Fabric-1.20.1-12.1.9.jar",
+      "size": 113816,
+      "sha256": "3775edba439d7a723a64d8b04348907e7bc6d89cee89a04bc933b0d8bf867aed",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/AMCbgyVw/versions/38XqS44o/Tips-Fabric-1.20.1-12.1.9.jar"
+      ]
+    },
+    {
+      "path": "mods/搬运_carryon-fabric-1.20.1-2.1.2.7.jar",
+      "size": 443033,
+      "sha256": "8d25fb164fc4cc15cd9123a915c880c55527efe3fec26b2c7febf09e65c6ebdd",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/joEfVgkn/versions/Mkla4B3q/carryon-fabric-1.20.1-2.1.2.7.jar"
+      ]
+    },
+    {
+      "path": "mods/数据包修复_packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "size": 188661,
+      "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+      ]
+    },
+    {
+      "path": "mods/文礼_civillis-fabric-2.0.1-release+mc1.20.1.jar",
+      "size": 738281,
+      "sha256": "5398c66629ee2f6ddb11d28158d8a3286fc76e1255fa20ca4cf2d785e32cb1f6",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Dx2SPPEi/versions/5sG8apMo/civillis-fabric-2.0.1-release%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/旅人标题_TravelersTitles-1.20-Fabric-4.0.2.jar",
+      "size": 345764,
+      "sha256": "9b77eb5dc1a6f4be31ca91f84e4dcdac746c2909fb00fe328390a1b4f044e567",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/JtifUr64/versions/MbifZGB0/TravelersTitles-1.20-Fabric-4.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/易物站_BarteringStation-v8.0.0-1.20.1-Fabric.jar",
+      "size": 189576,
+      "sha256": "55b6e257c9f7adca049fd9e948d221227051c72e6c3bb1f8387dfda6040e6599",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/EOig9U0j/versions/tCw8RpfZ/BarteringStation-v8.0.0-1.20.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/更多动画_notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
+      "size": 1872786,
+      "sha256": "43ccc8f6ca509ddce53b5763ef0c3c94cdc5e417571907e5dd88f3471788169c",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/MPCX6s5C/versions/PdFmKT5K/notenoughanimations-fabric-1.12.7-mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/更好的进度_BetterAdvancements-Fabric-1.20.1-0.6.0.73.jar",
+      "size": 99935,
+      "sha256": "5d9b58d64c101c680d8bedea423cc1e689bcb4473bf07751579888f9e55676de",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Q2OqKxDG/versions/1soYKvDK/BetterAdvancements-Fabric-1.20.1-0.6.0.73.jar"
+      ]
+    },
+    {
+      "path": "mods/更真实的第一人称模型_firstperson-fabric-2.7.3-mc1.20.1.jar",
+      "size": 1543580,
+      "sha256": "b7159166c8a0c555366a6763fc76e5e580060d08b4a64cb7e4428d440cccbbb5",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/H5XMjpHi/versions/vSfLd8fO/firstperson-fabric-2.7.3-mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/望远镜改进_spyglass_improvements-fabric-1.5.12+mc1.20+fabric.jar",
+      "size": 61977,
+      "sha256": "a4810524b0d698e2e0def497bb103ee8432f25ac88048e6744ef255b17cd7af8",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Z6ykjRlM/versions/ySttssF3/spyglass_improvements-fabric-1.5.12%2Bmc1.20%2Bfabric.jar"
+      ]
+    },
+    {
+      "path": "mods/构造运动_tectonic-3.0.17-fabric-1.20.1.jar",
+      "size": 319868,
+      "sha256": "ff333d025314842ef5b9a7528be9f21b418a8f11d90a3bc50000544432c2830c",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/lWDHr9jE/versions/mz3wlQKd/tectonic-3.0.17-fabric-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/模组菜单_modmenu-7.2.2.jar",
+      "size": 721366,
+      "sha256": "a041b0f0305ffa5eb90120aa23768e1cfbb27583904b1751e3783c0f69382f1a",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar"
+      ]
+    },
+    {
+      "path": "mods/死亡墓碑_youre-in-grave-danger-fabric-2.0.16.jar",
+      "size": 825112,
+      "sha256": "f86c5d1d8766a384be61ac7f456edb654b91cb9b73b6b1b327db26a47dc0a829",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/HnD1GX6e/versions/FsXdhUb2/youre-in-grave-danger-fabric-2.0.16.jar"
+      ]
+    },
+    {
+      "path": "mods/氛围结构_Structory_1.20.x_v1.3.5.jar",
+      "size": 1286462,
+      "sha256": "f13e9f54fa5b7cdf09c3110bda9b79f8f60bd5bb0476fc5626c5e590dd46e6e1",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/aKCwCJlY/versions/FkaSuQb0/Structory_1.20.x_v1.3.5.jar"
+      ]
+    },
+    {
+      "path": "mods/氛围结构塔楼_Structory_Towers_1.20.x_v1.0.7.jar",
+      "size": 526234,
+      "sha256": "74aa182524af55e172d7bfcf828dd1c1a3259a304980e7a94fbfbf1f0d9fac0c",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/j3FONRYr/versions/fTl6NfPL/Structory_Towers_1.20.x_v1.0.7.jar"
+      ]
+    },
+    {
+      "path": "mods/汤姆的简易存储_toms_storage_fabric-1.20-1.7.1.jar",
+      "size": 1537265,
+      "sha256": "3487d7b56b9ec734a9b06e356839f2177bc32f569682a552ecf9ccc619d5913c",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/nvqkBIsD/toms_storage_fabric-1.20-1.7.1.jar"
+      ]
+    },
+    {
+      "path": "mods/沃克斯_voxy-0.2.14-alpha-aea1324.jar",
+      "size": 12578143,
+      "sha256": "c74affeaee8d7c6823613f1ca5046ab79a4973ba4597fdaaf73733da3040543b",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/mods/沃克斯_voxy-0.2.14-alpha-aea1324.jar"
+    },
+    {
+      "path": "mods/沉浸式家具_immersive_furniture-fabric-0.4.1+1.20.1.jar",
+      "size": 1059725,
+      "sha256": "c9e2cd4138d9fc23b61a02823290990b181d9de9a2bbb903eeefe73c772970dc",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/SvN6UGeF/versions/lyFuGwuO/immersive_furniture-fabric-0.4.1%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/沉浸式机械_immersive_machinery-0.2.1+1.20.1-fabric.jar",
+      "size": 896206,
+      "sha256": "736f5c3155f089c03b0b1361d23dff2c3553d9d3114be3f8224ebccd8e698488",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/kGP3J2TW/versions/MZgtiDpV/immersive_machinery-0.2.1%2B1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/沉浸式界面动画_ImmersiveUI-FABRIC-0.3.0.jar",
+      "size": 215188,
+      "sha256": "9079b5c5101c3c835c88d78cefe8fbb92ca1af1db2eee3051ef3c5fb5182f880",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/9wv7LuMc/versions/icjI7ruC/ImmersiveUI-FABRIC-0.3.0.jar"
+      ]
+    },
+    {
+      "path": "mods/沉浸式飞机_immersive_aircraft-1.5.0+1.20.1-fabric.jar",
+      "size": 2430374,
+      "sha256": "42dba245ecd85dc25985b37cdc56d9df95908995dc0960c3521bbc12863d128e",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/x3HZvrj6/versions/dNHanmFP/immersive_aircraft-1.5.0%2B1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/治愈营火_healingcampfire-1.20.1-7.1.jar",
+      "size": 41315,
+      "sha256": "3a9a143e6ff85b59c10069dcabef77a808ecddfccf68f1c749d2c8598a14c5ac",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/kOuPUitF/versions/IzQmvbYC/healingcampfire-1.20.1-7.1.jar"
+      ]
+    },
+    {
+      "path": "mods/游戏内输入法续更版_ContingameIME-1.0.7-1.20.1-fabric.jar",
+      "size": 194045,
+      "sha256": "c5d5252d6ea35bd24b3ddd7d3ebfefc24e20b7846cd44f045b1414cc419a4602",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/5Z2YdwIT/versions/ZKNh0y2c/ContingameIME-1.0.7-1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/游戏菜单移除GFARB_gamemenuremovegfarb-fabric-mc1.19.4-2.1.2.jar",
+      "size": 34571,
+      "sha256": "c95a719354835b88f4e1cc0afce43359af6a3266c9c86c812c2761ad60cd6789",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/bKQclmIt/versions/RqkO2I7y/gamemenuremovegfarb-fabric-mc1.19.4-2.1.2.jar"
+      ]
+    },
+    {
+      "path": "mods/火花_spark-1.10.53-fabric.jar",
+      "size": 3082974,
+      "sha256": "00c034e684fa4471b41539dc29a8d39cc6f22eb29b2fa423895efc978a391d2d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/l6YH9Als/versions/XGW2fviP/spark-1.10.53-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/物品物理掉落轻量版_ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar",
+      "size": 23941,
+      "sha256": "43fba80fca4c0ed034545608f7184a7c45e9b7d2d5bb09c6409f0656e4a361ae",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/OuyCgP8t/versions/ZoEtecc4/ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/物品配方查询_emi-1.1.24+1.20.1+fabric.jar",
+      "size": 1124008,
+      "sha256": "537b062e0dc6f028cf84cf66a473ed1b8842219a708d17cdb292401441b0f367",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/fRiHVvU7/versions/YbXDHf8W/emi-1.1.24%2B1.20.1%2Bfabric.jar"
+      ]
+    },
+    {
+      "path": "mods/物理声效重制版_sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
+      "size": 205569,
+      "sha256": "275467bef6e56aab50b0c66ed42b2984160d36c65edb1b986e3c7c81d37e9253",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/qyVF9oeo/versions/sCsWXt85/sound-physics-remastered-fabric-1.20.1-1.5.1.jar"
+      ]
+    },
+    {
+      "path": "mods/玉_Jade-1.20-Fabric-11.13.3.jar",
+      "size": 553868,
+      "sha256": "5a2830f6e5edabbb632c33eed5b9cabf45495ccb937c976a3656efe74a183375",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/nvQzSEkH/versions/ahavHbAT/Jade-1.20-Fabric-11.13.3.jar"
+      ]
+    },
+    {
+      "path": "mods/玩家活动提示_watut-fabric-1.20.1-1.2.3.jar",
+      "size": 789018,
+      "sha256": "1f3da9141ca583b1bcc706e9826aa79d788b2b0c59202508c596526dc1016e67",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/AtB5mHky/versions/Ub8MHZaV/watut-fabric-1.20.1-1.2.3.jar"
+      ]
+    },
+    {
+      "path": "mods/现代化修复_modernfix-fabric-5.25.2+mc1.20.1.jar",
+      "size": 545175,
+      "sha256": "5c1f852046e62a17056bb6b571164e61644076c5eb9029c92b31e337cc62c0d9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/nmDcB62a/versions/rPmgLeZC/modernfix-fabric-5.25.2%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/生活调味料_sol2f-2.7.1.jar",
+      "size": 111986,
+      "sha256": "49b2b31ad5059c652ecaba3243ce0c4bc730c8ab1f454b7df320271f341e4f42",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/mkvFT6R6/versions/QLLixKlN/sol2f-2.7.1.jar"
+      ]
+    },
+    {
+      "path": "mods/硫磺扩展_SimplySulphur-1.0_1.20-Fabric.jar",
+      "size": 70675,
+      "sha256": "d57a46e0a38d4fda969c48502bf8af4ccf34cd11ebe49d5d5266c9918113bd14",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/FuIcHnhX/versions/owOdZ467/SimplySulphur-1.0_1.20-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/硬核复活_hardcorerevival-fabric-1.20.1-20.1.19.jar",
+      "size": 245426,
+      "sha256": "eb314b27da5c284e2a2c7bd7202d7f04ace7f3e5f567a4dad2a711026ace636c",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/HqKoXaXz/versions/XXZxvMBQ/hardcorerevival-fabric-1.20.1-20.1.19.jar"
+      ]
+    },
+    {
+      "path": "mods/禁用自定义世界警告_DisableCustomWorldsAdvice-4.1.jar",
+      "size": 38644,
+      "sha256": "84ee9a16c5d5955c19ddf9730a12132e0d2078c3bf15a91ad2a122665b2937a1",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/HdwRs3kc/versions/P23QCBEG/DisableCustomWorldsAdvice-4.1.jar"
+      ]
+    },
+    {
+      "path": "mods/移除Terralith开场提示_zRemove_SDL_Intro_v1.2.2.jar",
+      "size": 12238,
+      "sha256": "7a20d74dc05270616eeb5f53f51ebf5d67b43c3a3fed7d745377ab70107641fe",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/sk4iFZGy/versions/BHr8OLOk/zRemove_SDL_Intro_v1.2.2.jar"
+      ]
+    },
+    {
+      "path": "mods/稳态_homeostatic-1.20.1-2.9.16.2-FABRIC.jar",
+      "size": 2012732,
+      "sha256": "e2269ff8b8c1e982103f55cf1c68b52970590e900c5696fbc2404bd43268f2a4",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/oDobngty/versions/pzJh0p9r/homeostatic-1.20.1-2.9.16.2-FABRIC.jar"
+      ]
+    },
+    {
+      "path": "mods/简单的语音聊天_voicechat-fabric-1.20.1-2.6.22.jar",
+      "size": 5279173,
+      "sha256": "6a595ad90c3ab2cc9dfd25443aa404a7d18e91f84658d67123642de959c7f7a9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/9eGKb6K1/versions/u5T0ji6n/voicechat-fabric-1.20.1-2.6.22.jar"
+      ]
+    },
+    {
+      "path": "mods/粉笔_chalk-2.2.4.jar",
+      "size": 207385,
+      "sha256": "9993f2e5d645e3c834fbdfbea2fc626980ea50d1fb766f12837bc73390a12174",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/OrtjXTCH/versions/AnIA4EcY/chalk-2.2.4.jar"
+      ]
+    },
+    {
+      "path": "mods/粒子核心优化_particle_core-0.3.3+1.20.1.jar",
+      "size": 148084,
+      "sha256": "938feec321861988545fc33393a30eca7f1fad8fa75f5d0c8f23c19820911af1",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/RSeLon5O/versions/6es9W10B/particle_core-0.3.3%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/精美物品提示_obscure_tooltips-fabric-1.20.1-3.10.1.jar",
+      "size": 506915,
+      "sha256": "16b985d97c0075b95782b42b8a0de76184736891de0074546c22eafaf999aa9d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/5vetjDBY/versions/D8CPWH0x/obscure_tooltips-fabric-1.20.1-3.10.1.jar"
+      ]
+    },
+    {
+      "path": "mods/结构变体_repurposed_structures-7.1.25+1.20.1-fabric.jar",
+      "size": 8181073,
+      "sha256": "1182917ed45e47ca059b8a97c976922a7be92d0ba1a7b0f419d40e1a8ff2ae5f",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/muf0XoRe/versions/jaRcykAY/repurposed_structures-7.1.25%2B1.20.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/聊天头像_chat_heads-0.15.7-fabric-1.20.jar",
+      "size": 86846,
+      "sha256": "bb44a9edba4a2f7943e624342ae22d9f1048b23db4ac3037a4fa6b792af08eb9",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/nZ2Esof8/chat_heads-0.15.7-fabric-1.20.jar"
+      ]
+    },
+    {
+      "path": "mods/脚步声_PresenceFootsteps-1.10.1+1.20.1.jar",
+      "size": 5664952,
+      "sha256": "70f354e5ecd8993908601fcdfcb4e98f7b81f42192287282a5b86712e9a6be95",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/rcTfTZr3/versions/k0t6DSmw/PresenceFootsteps-1.10.1%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/自动汉化更新_I18nUpdateMod-3.7.0-all.jar",
+      "size": 49726,
+      "sha256": "66fc7f6debca5bfe6d7c6aa392f6e23a712dc018ae71cbb6e0b214ff6a28142d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/PWERr14M/versions/4ihDUjWs/I18nUpdateMod-3.7.0-all.jar"
+      ]
+    },
+    {
+      "path": "mods/自然主义_naturalist-fabric-4.0.3-1.20.1.jar",
+      "size": 4310075,
+      "sha256": "a21c21068a46bb7663376b0cce7e7ac9228aac46db2bc5f3d13ab9b44ed3aa92",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/F8BQNPWX/versions/dMGBsRgz/naturalist-fabric-4.0.3-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/自然罗盘_NaturesCompass-1.20.1-2.6.0-fabric.jar",
+      "size": 238575,
+      "sha256": "9df61c2be27df9e1e4df1466db802a7e5a7d68150e2b1db667a6e7f119610d66",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/fPetb5Kh/versions/3dox9JXF/NaturesCompass-1.20.1-2.6.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/自然音效_AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar",
+      "size": 53436017,
+      "sha256": "26d92256d4bc40d4bcfcc510efbefa08f3d67d63b04201c768974cd72cbdc88f",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/fM515JnW/versions/skzzVNCx/AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/苦力怕革新_creeperoverhaul-3.0.2-fabric.jar",
+      "size": 1451306,
+      "sha256": "cdbfbdfe66dab1791b9a79f11fffa64615e7d8f70a8dbe2228aed7f147e32d43",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/MI1LWe93/versions/Mw0Hq1SZ/creeperoverhaul-3.0.2-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/苹果皮_appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "size": 1097240,
+      "sha256": "821241285f534fd04aa15a91f3d1a6059135bce2d4b6e409fa1ae8825b4c9702",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/N5XeV21r/appleskin-fabric-mc1.20.1-2.5.2.jar"
+      ]
+    },
+    {
+      "path": "mods/营养平衡补丁_modpack-diet-balance-1.0.0.jar",
+      "size": 20402,
+      "sha256": "4500dddb06b09ef4fceaeff34bc0e423ae47c810f05ade093c42ce992652c954",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/mods/营养平衡补丁_modpack-diet-balance-1.0.0.jar"
+    },
+    {
+      "path": "mods/资源与掉落查询_JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar",
+      "size": 278357,
+      "sha256": "86ba80927b955997cfffbc08c62511febf37bc4171d0971a9e6b4b919ad9e8a2",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/uEfK2CXF/versions/9HWvOVzO/JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar"
+      ]
+    },
+    {
+      "path": "mods/轻量物品整理_InventorySorter-1.9.0-1.20.jar",
+      "size": 222894,
+      "sha256": "201c454623ed5932909f0d262a3782f1e276464315f86eaa2464cc90d383a7f4",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/5ibSyLAz/versions/tr2ZGtz4/InventorySorter-1.9.0-1.20.jar"
+      ]
+    },
+    {
+      "path": "mods/进度牌匾_AdvancementPlaques-1.20.1-fabric-1.6.7.jar",
+      "size": 194905,
+      "sha256": "a162aa8d872f5327405ba1ce1d601a825eb36f530e61d5fcae6c8d83d7107d94",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/9NM0dXub/versions/xX9KGjcD/AdvancementPlaques-1.20.1-fabric-1.6.7.jar"
+      ]
+    },
+    {
+      "path": "mods/连续纹理_continuity-3.0.0+1.20.1.jar",
+      "size": 1016063,
+      "sha256": "fdb646bd51667c57e576d1412c740ac48e3bf6953294dde11a62101a09395fe3",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/1IjD5062/versions/qGTDcjHM/continuity-3.0.0%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/连锁采集_veinmining-fabric-1.5.0+1.20.1.jar",
+      "size": 460079,
+      "sha256": "493186ee89f4da0be67e5d5b2c6479050b4f5186c3262437694062f2c94de285",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/bRAPbNyF/versions/PFFXEfYV/veinmining-fabric-1.5.0%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/通用拼音搜索_jecharacters-1.20.1-fabric-4.6.12.jar",
+      "size": 279784,
+      "sha256": "9471f5631179babaf174a812a86827a7ebdb1d76be513be2a889bc23502405f7",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/I7k4B65h/versions/6DwOKSTi/jecharacters-1.20.1-fabric-4.6.12.jar"
+      ]
+    },
+    {
+      "path": "mods/通知提示隐藏_OpenSauceToastKiller.jar",
+      "size": 8038,
+      "sha256": "42bf6b6bfaf14f7e6d0d35d1875c72e80ea510106995af17e71bc8c5b3db8775",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/DoJ9HqFj/versions/yVqxMY32/OpenSauceToastKiller.jar"
+      ]
+    },
+    {
+      "path": "mods/配置界面_configured-fabric-1.20.1-2.2.3.jar",
+      "size": 591886,
+      "sha256": "e48fa65de9e361facc8abf0c13b5dc3dcc4922d832c1e02cab39dc8b99285057",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://media.forgecdn.net/files/5180/902/configured-fabric-1.20.1-2.2.3.jar"
+      ]
+    },
+    {
+      "path": "mods/钠_sodium-fabric-0.5.13+mc1.20.1.jar",
+      "size": 971552,
+      "sha256": "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/钠扩展_sodium-extra-0.5.9+mc1.20.1.jar",
+      "size": 370701,
+      "sha256": "5cae656838b595e27d5133264374e5d90f5f35a39e343bfc5a76b908fec97c9f",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/PtjYWJkn/versions/mDbF0LZT/sodium-extra-0.5.9%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/钠选项接口_sodiumoptionsapi-fabric-1.0.10-1.20.1.jar",
+      "size": 657853,
+      "sha256": "2e34c4ecac29d2ae363d433b5104aae986161e887252e145fa84a27d04761612",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Es5v4eyq/versions/nww69hqs/sodiumoptionsapi-fabric-1.0.10-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/铁氧体磁芯_ferritecore-6.0.1-fabric.jar",
+      "size": 125197,
+      "sha256": "c7ba1118a05b2da900d1c369fbe1017a3e3ec3cafe5e51398b851279b9becf24",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/铟_indium-1.0.36+mc1.20.1.jar",
+      "size": 105382,
+      "sha256": "8434d0abc8826e2540c26741fea45a1ab9d48f650746de282b36850fa1d01999",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/Orvt0mRa/versions/nQHYSjxO/indium-1.0.36%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/锂_lithium-fabric-mc1.20.1-0.11.4.jar",
+      "size": 691483,
+      "sha256": "76133efe92aea907cf75562d9e26517deb170e2580e1ecd4979da2c8902de782",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/iEcXOkz4/lithium-fabric-mc1.20.1-0.11.4.jar"
+      ]
+    },
+    {
+      "path": "mods/锦致装饰_supplementaries-1.20-3.1.44-fabric.jar",
+      "size": 13512312,
+      "sha256": "6a1fc8ad9ce0c4498d620837ba9f45f899b1329eda04b93ed1a6a98b83cf68c5",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/fFEIiSDQ/versions/hsHs7Gle/supplementaries-1.20-3.1.44-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/键位冲突显示_Controlling-fabric-1.20.1-12.0.2.jar",
+      "size": 122778,
+      "sha256": "f7bbb7e37f2118af29450ec468d3ce4ec2606fead2861f4092a43509c6803ed6",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/xv94TkTM/versions/6ipZLQSK/Controlling-fabric-1.20.1-12.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/附魔描述_EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
+      "size": 60972,
+      "sha256": "282d01a7688e803e429ccb24bf175f7fc5a8a0ae9a307be4d38c6e8bc9b8e5ee",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/UVtY3ZAC/versions/YWWrhjUf/EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/附魔灌注台_EnchantingInfuser-v8.0.3-1.20.1-Fabric.jar",
+      "size": 157962,
+      "sha256": "12ddb587239765a2f24e90f2689d6199515f66f84a6599d29937cee54ef250da",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/ePv85y52/versions/8ZYi5jjW/EnchantingInfuser-v8.0.3-1.20.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/隐藏HUD_hidehud-1.4-fabric-1.20.1.jar",
+      "size": 81895,
+      "sha256": "b62ae36055cf35fa606aeb1b89437a6170f9e8ede947873cde80027663c4a476",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/C90IWMRI/versions/c9M0FYPJ/hidehud-1.4-fabric-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/静谧四季_SereneSeasons-fabric-1.20.1-9.1.0.3.jar",
+      "size": 383980,
+      "sha256": "7de5b227f6601d99e32fd818d067278e7cd15d50893a1ce9b327c2e92cc3f1f4",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/e0bNACJD/versions/GICZwCsE/SereneSeasons-fabric-1.20.1-9.1.0.3.jar"
+      ]
+    },
+    {
+      "path": "mods/鞘翅槽_elytraslot-fabric-6.4.4+1.20.1.jar",
+      "size": 85106,
+      "sha256": "ba49a677be30a9b003c2889c5f1bec1db95f875802adb8ae659bd64d7cc3b24d",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/mSQF1NpT/versions/7w60aZYA/elytraslot-fabric-6.4.4%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/鼠标手势_MouseTweaks-fabric-mc1.20-2.26.jar",
+      "size": 77943,
+      "sha256": "1eb9f0c7878598a3a7dfb52cd0e8159ebf8b33b04e6df232534fed2fbb6616e4",
+      "policy": "replace",
+      "source": "url",
+      "downloads": [
+        "https://cdn.modrinth.com/data/aC3cM3Vq/versions/mjuG4AYd/MouseTweaks-fabric-mc1.20-2.26.jar"
+      ]
+    },
+    {
+      "path": "moonlight-global-datapacks/modpack_civilization/data/modpack_civil/civil_blocks/settlement_blocks.json",
+      "size": 1539,
+      "sha256": "adc540c2b2b2bed8af67693c3c74c8bc6d8dda35a55338d17dd97e81ccee98e2",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/moonlight-global-datapacks/modpack_civilization/data/modpack_civil/civil_blocks/settlement_blocks.json"
+    },
+    {
+      "path": "moonlight-global-datapacks/modpack_civilization/data/modpack_civil/civil_zone_policies/hostile_structures.json",
+      "size": 5795,
+      "sha256": "8d0bbc41cf1827b34378926f5d36dbd4e68fcb276b788e571bd40e0936f6f8c9",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/moonlight-global-datapacks/modpack_civilization/data/modpack_civil/civil_zone_policies/hostile_structures.json"
+    },
+    {
+      "path": "moonlight-global-datapacks/modpack_civilization/pack.mcmeta",
+      "size": 160,
+      "sha256": "16a7408c3c787e750606df72c0979b809140cf43fe360410af254ad3a97a3d31",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/moonlight-global-datapacks/modpack_civilization/pack.mcmeta"
+    },
+    {
+      "path": "options.txt",
+      "size": 71,
+      "sha256": "bbb16f02c83201f69edc2cde15118851e607cdcecc97a7994bccbd0726730157",
+      "policy": "seed",
+      "source": "bundle",
+      "archivePath": "overrides/options.txt"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/carryon/lang/zh_cn.json",
+      "size": 66,
+      "sha256": "2fec18d403e4f2dfd2975d15c51f0a1275db65e9675e0866b36dfc9d0f3d53a8",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/carryon/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/chalk/lang/zh_cn.json",
+      "size": 3598,
+      "sha256": "c01854f5a897e0665edba7d96b24887562427a17ed60db174008128660e5cc99",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/chalk/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/charmofundying/lang/zh_cn.json",
+      "size": 43,
+      "sha256": "7a92d32d61aecc95729869c584c0a55bea27977a3e2437d070c0bbe4c258b3a9",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/charmofundying/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/diet/lang/zh_cn.json",
+      "size": 1405,
+      "sha256": "4310f9f41e971aa7bdecd65a969b314cc1badf40b5d8f619facafa4fd5443e44",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/diet/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/enchdesc/lang/zh_cn.json",
+      "size": 14720,
+      "sha256": "0e06b90f5a6d26237252521a2ed4c013a77694f0edf64bd2366421ae4eb5f815",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/enchdesc/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/golemoverhaul/lang/zh_cn.json",
+      "size": 3092,
+      "sha256": "4e1cd9a7a8c7f98376edf72f2a882aece72d1fb04ca937cc6248eabc5fdfd400",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/golemoverhaul/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/hardcorerevival/lang/zh_cn.json",
+      "size": 1090,
+      "sha256": "bc993118eb22d08fc2905a91a16d1d5367b800026c7345520a04dbf044c5ddb4",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/hardcorerevival/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/homeostatic/textures/gui/wetness.png",
+      "size": 322,
+      "sha256": "5da45d6443d6bd7ac7f0aec8ad7f8d9c4668ed3915367e063b984f2ed42cd793",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/homeostatic/textures/gui/wetness.png"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/map_atlases/lang/zh_cn.json",
+      "size": 2283,
+      "sha256": "b32d38e4bea58ce379c2408158ba6b2889655e7342570cadc9e391db4dbbac5c",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/map_atlases/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/presencefootsteps/lang/zh_cn.json",
+      "size": 1122,
+      "sha256": "abd7e4ee2802a44fd7e3ec91394f6dd15742075132a6d2fc456da3ffa1ca51c4",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/presencefootsteps/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/repurposed_structures/lang/zh_cn.json",
+      "size": 10363,
+      "sha256": "20d96d9d0ab339e9d242c9d4d0804467d8dd66a0743f113720b0dd9da1469c61",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/repurposed_structures/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/sereneseasons/lang/zh_cn.json",
+      "size": 1816,
+      "sha256": "7ccdbcca099868f0a81b6c28ab84c73fb792684d7ca35b32e5f366d08dfcf4f1",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/sereneseasons/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/simply_sulphur/lang/zh_cn.json",
+      "size": 206,
+      "sha256": "653fcf96560e3d83e4fc17ff0530d548136df046c882fce67da0af07453c9dd5",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/simply_sulphur/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/smallships/lang/zh_cn.json",
+      "size": 15557,
+      "sha256": "511a4fd51435741e89055febac54da33a86e0afbba541e0135d3cc04827893bf",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/smallships/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/spyglass_improvements/lang/zh_cn.json",
+      "size": 1293,
+      "sha256": "9c22580ee72927adb0e38a038fe6657f7a414cc324d5c2deda68a2f017035941",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/spyglass_improvements/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/voicechat/lang/zh_cn.json",
+      "size": 12596,
+      "sha256": "03ee3df0ca6773e57a398c313b6f457b91e5664b437861fc0c59e671695ba883",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/voicechat/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/waystones/lang/zh_cn.json",
+      "size": 8910,
+      "sha256": "c129f248d87e76dbb337e2db1e33445156e04e721b9075e756fa2e3ffd369830",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/waystones/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/assets/yigd/lang/zh_cn.json",
+      "size": 5273,
+      "sha256": "671ba88c9a6b92670290e40c794867da8fdd6915c0d8035c47415290a05b4e07",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/assets/yigd/lang/zh_cn.json"
+    },
+    {
+      "path": "resourcepacks/modpack_overrides/pack.mcmeta",
+      "size": 117,
+      "sha256": "b87ebff8d524ae8095a4817fe0ab0e84c3311832962343bbc67333ee9d0ead51",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_overrides/pack.mcmeta"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t03_favorite.json",
+      "size": 275,
+      "sha256": "ef012815f461841afb1d316990c31f96e039c1f9c4719bdf5a2299d4d45a6df1",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t03_favorite.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t04_pinyin_search.json",
+      "size": 267,
+      "sha256": "a8af02cdf52ddea072d7cf28c3a881d50d9a97b0d132a5a4f04c2a19ec24cd36",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t04_pinyin_search.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t06_inventory_sort.json",
+      "size": 273,
+      "sha256": "9419af29c27b9fff4a8f7436570040849494d0a43ec22e186e3718b6d1981030",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t06_inventory_sort.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t09_harvest_hoe.json",
+      "size": 367,
+      "sha256": "14e4ff16d6021eaa3d1b778b832ccf3ba89b029154ae66152b3c23cecdeab9e5",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t09_harvest_hoe.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t11_carry_container.json",
+      "size": 502,
+      "sha256": "8cd2005392106c2a78330b593c006d1a856a78daa3f5f390dcca1122ccf04b00",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t11_carry_container.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t13_jade_details.json",
+      "size": 255,
+      "sha256": "9c0186cef1d2b01e4bb6dde7c1bb6ae30c3b39983647b602bf7ce431dedccf26",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t13_jade_details.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t14_status_effects.json",
+      "size": 400,
+      "sha256": "39bb5be1b60c6b16aeb2aebd6cc426ebcf513333dfa9b4332b3e250d8b31622f",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t14_status_effects.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t16_dynamic_light.json",
+      "size": 273,
+      "sha256": "41a86e3eefadd31eb56ee0197ad4e1526fde7849db25bc5ce6f203cd007e8a3d",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t16_dynamic_light.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t17_spyglass.json",
+      "size": 392,
+      "sha256": "499e34b2b5bdf974d5ed18ef67f1d5e02b5552fd1c3df875d14209728d4d9f11",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t17_spyglass.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t20_screenshot.json",
+      "size": 392,
+      "sha256": "ca10de63657747026773e2d0d264b12f8b1c9a377187ca2ef80d9a102a3f0e4d",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t20_screenshot.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t25_firstperson.json",
+      "size": 367,
+      "sha256": "4703b302262a1b6482a42d669a8790590e97be9d6e90a84479d643d6c84dedea",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t25_firstperson.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t26_revive.json",
+      "size": 322,
+      "sha256": "cde8a19ffb0694dc5820a29eb5b19f7855c778ac656823ba5626a325425e2ef5",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t26_revive.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t27_campfire_heal.json",
+      "size": 283,
+      "sha256": "6fd2b1e7fe7a34e1adbea7648a198882278b9b8e6f00781666cca0828b270560",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t27_campfire_heal.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t28_magnum_torch.json",
+      "size": 313,
+      "sha256": "6298f661f5a05038dfb3792ac7d0e34b178f50b6db971d207b102a9075531a51",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t28_magnum_torch.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t29_trading_post.json",
+      "size": 283,
+      "sha256": "2e690080a09f03c837c83870f81583a7859d52955b659e078ce89a327f5a2b30",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t29_trading_post.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t30_bartering.json",
+      "size": 280,
+      "sha256": "4cf411593032f5c5dc12923b25858869b8ad57422acde6c6cebf4676e41ad70f",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t30_bartering.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t31_feeding_trough.json",
+      "size": 283,
+      "sha256": "25295dd2f0d1fefb331034d1dbd70a2d10dad351df40bc3461f911079d6ed7df",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t31_feeding_trough.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t32_homeostatic.json",
+      "size": 307,
+      "sha256": "29a5e87da236ac023dd4a5ad8015292c8f19f555b6e20ee04a5e7838ef80564b",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t32_homeostatic.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t33_veinmining.json",
+      "size": 358,
+      "sha256": "2bc27ad009c486f7ce08d14b8082482c51a7bfc33d3a575d49f16cc85988a639",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t33_veinmining.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t34_waystones.json",
+      "size": 295,
+      "sha256": "f5249a5136ec3f6156343d3aee7ba454d33c539bbdfcf725142c53f6bd40facb",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t34_waystones.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t35_grave.json",
+      "size": 283,
+      "sha256": "d8e7af39ec07384a64441af79ee882e18c9a2f32e5ca804414e80f827cff4638",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t35_grave.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t36_totem_charm.json",
+      "size": 286,
+      "sha256": "a6064fd6e232926c1d245ac2fdf50739e8380046d430a7aa3b2d54e026b45cd8",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t36_totem_charm.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t37_elytra_slot.json",
+      "size": 265,
+      "sha256": "4add6b2d59a70fbaa2571a420171652442394ade2923cc95cf8d2b59262caad4",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t37_elytra_slot.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t38_seasons.json",
+      "size": 292,
+      "sha256": "851b182dc7a5a254fd5a26f5254ace9cf7fa6db212992661b19e1db00f853f43",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t38_seasons.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t39_storage.json",
+      "size": 292,
+      "sha256": "1f7728e25dc36eae8b5d5f46355a93e9f5372ee1d717fd010a6b6cba463842e3",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t39_storage.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t40_atlas.json",
+      "size": 292,
+      "sha256": "ff646011baf2f2e6c615a845c0b71acebc86741b77e64f78f5671721c80ff4ee",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t40_atlas.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/assets/modpack/tips/t41_food_variety.json",
+      "size": 235,
+      "sha256": "4e3638005617a57726b46a62c1e527b3016094186c28cec0a5cc93c17819f563",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/assets/modpack/tips/t41_food_variety.json"
+    },
+    {
+      "path": "resourcepacks/modpack_tips/pack.mcmeta",
+      "size": 122,
+      "sha256": "6df6dcf0f7b0082db35e5acb9ee42f2ccffd2ae72262a06e195303d2425abf82",
+      "policy": "replace",
+      "source": "bundle",
+      "archivePath": "overrides/resourcepacks/modpack_tips/pack.mcmeta"
+    }
+  ]
+}
