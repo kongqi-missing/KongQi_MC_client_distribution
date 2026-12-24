@@ -2,14 +2,14 @@
   "schema": 2,
   "packId": "kongqi-client-test",
   "packName": "空琦的整合包",
-  "version": "1.2.1",
+  "version": "1.2.0-alpha.0",
   "side": "client",
   "minecraft": "1.20.1",
   "loader": "0.19.5",
   "bundle": {
     "file": "client.mrpack",
-    "size": 16956013,
-    "sha256": "963e963929de290331d20f1d048d3d53eb411f8afa2f981f85bdf4aa54633328"
+    "size": 16956030,
+    "sha256": "f1345e441c5854f7dedf93cb32d0f705b9da7bea3111bfcedaaed71df44398db"
   },
   "updater": {
     "path": "mods/整合包更新器_modpack-pack-updater-0.4.6-dev.jar",

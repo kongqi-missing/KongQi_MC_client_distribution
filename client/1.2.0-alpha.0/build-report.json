@@ -3,8 +3,8 @@
   "privateTestOnly": true,
   "repository": "kongqi-missing/KongQi_MC_client_distribution",
   "packName": "空琦的整合包",
-  "version": "1.2.1",
-  "sourceLockVersion": "1.2.1",
+  "version": "1.2.0-alpha.0",
+  "sourceLockVersion": "1.2.0-alpha.0",
   "checkedRootJars": 162,
   "bundledMods": [
     "modpack_core",
@@ -438,10 +438,10 @@
     "config/shieldexp-common.json",
     "config/via_romana.json"
   ],
-  "bundleSize": 16956013,
-  "bundleSha256": "963e963929de290331d20f1d048d3d53eb411f8afa2f981f85bdf4aa54633328",
+  "bundleSize": 16956030,
+  "bundleSha256": "f1345e441c5854f7dedf93cb32d0f705b9da7bea3111bfcedaaed71df44398db",
   "files": 551,
   "managedFiles": 436,
   "downloadFiles": 159,
-  "changelogSha256": "6627b98cc1dbe0fe25b218184573a73b9be8396c4f350082c80273ed7a198fe5"
+  "changelogSha256": "2ee0fd506e67ae9f091340861a57340cf975ac18fed521634e18c3350b9ad79d"
 }
