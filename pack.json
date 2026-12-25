@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "packId": "kongqi-client-test",
-  "latest": "1.2.0-alpha.0",
+  "latest": "1.2.0-alpha.1",
   "versions": [
     "client-test-1",
     "client-test-2",
@@ -24,6 +24,7 @@
     "1.1.4-alpha.3",
     "1.1.4-alpha.4",
     "1.1.4-alpha.5",
-    "1.2.0-alpha.0"
+    "1.2.0-alpha.0",
+    "1.2.0-alpha.1"
   ]
 }
